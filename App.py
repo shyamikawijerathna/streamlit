@@ -22,7 +22,7 @@ with col2:
 if summarizer_button and user_input:
     with st.spinner("Summarizing......"):
         result = summarizer_modal(user_input)
-        summary_text = result[0]['summery_text']
+        summary_text = result[0]['summary_text']
         st.markdown(summary_text)
 
 elif summarizer_button:
